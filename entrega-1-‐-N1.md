@@ -28,7 +28,7 @@ Cenário: Serviço de Assinatura de Marmitas
 <img width="255" height="523" alt="Captura de tela 2026-09-13 214532" src="https://github.com/user-attachments/assets/aebde1be-2fec-4fa6-91fd-6ef636de76fc" />
 
 
-Atividade realizada individualmente por [seu nome], responsável por todas as etapas: elaboração do storyboard, prototipação das telas e gravação do vídeo explicativo.
+Atividade realizada individualmente por Beatriz, responsável por todas as etapas: elaboração do storyboard, prototipação das telas e gravação do vídeo explicativo.
 
 
 https://youtube.com/shorts/QQErp8HtWys?feature=share
